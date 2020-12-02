@@ -24,5 +24,5 @@ boxstartershell
 Run the script ($cred is the admin password for the machine to handle reboots):
 
 ```
-Install-BoxstarterPackage -PackageName https://raw.githubusercontent.com/OssoVR/windows-dev-box-setup-scripts/master/dev_osso_prog.ps1 -DisableReboots -Credential $cred
+Install-BoxstarterPackage -PackageName https://raw.githubusercontent.com/OssoVR/windows-dev-box-setup-scripts/master/dev_osso_prog.ps1 -RebootOk -Credential $cred
 ```
